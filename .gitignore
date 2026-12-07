@@ -9,5 +9,9 @@ HudsonU.csv
 test.py
 SHMC_NoShows.csv
 telco_churn.csv
+movie_reviews_20k.csv
+
+T10_SOTU.ipynb
+# prof. API key
 
 settings.json
